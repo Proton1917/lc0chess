@@ -19,3 +19,9 @@ xcuserdata
 compile_flags.txt
 .vscode
 .mesonpy*
+macos-app/build/
+macos-app/.build/
+macos-app/.swiftpm/
+macos-app/build/dmg_parts/
+macos-app/build/*.dmg
+weights/
